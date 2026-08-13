@@ -14,7 +14,10 @@ In a command window, navigate to the `frugalai\thrifty` directory.
 
 Start thrifty using `python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
 
-The interface shows a number of links, each accompanied by a sublink to a graph. Click on `Graph of Dag` and it opens a box-and-arrows picture. Each box is an agent that will complete a task and the arrow shows the communication routing. So in this case a `DAGAgent` will operate on your initial prompt, and the `ExtractAgent` will work on the output of the `DAGAgent`.
+The interface shows a number of links, each accompanied by a sublink to a graph. The bottom pair are empty, so if you click on `Automation¬ you will get a server error, and if you click on `Graph of Automation` you will get a message `Automation not found in ROUTES. No graph page created.` Once you have completed the first steps of this tutorial, your creation will appear here.
+
+
+Click on `Graph of Dag` and it opens a box-and-arrows picture. Each box is an agent that will complete a task and the arrow shows the communication routing. So in this case a `DAGAgent` will operate on your initial prompt, and the `ExtractAgent` will work on the output of the `DAGAgent`.
 
 **What is a DAG?** A directed acyclic graph (DAG) has no loops. This means that information flows in the direction of the arrows and, importantly, has a well-defined start and end. By deciding that we will only run workflows that are DAGs we avoid the [Halting Problem](https://en.wikipedia.org/wiki/Halting_problem). The `DAGAgent`, then, generates a possible graph of agents and their interactions that will meet the requested prompt. In some systems you will provide a list of "skills" and the agent will generate the order in which to run them, if not carefully controlled this can result in a loop where the same tasks are being done over and over, which is potentially expensive! The `DAGAgent` is generating suggestions as to both what agents we should build and also the order in which we should then run them. If we had all the agents already, and knew which inputs they need and which outputs they generate, we could instead use [AI Planning](https://planning.wiki/guide) which has the advantage of being sound (if it finds a plan, that plan does meet the goal) and complete (if a valid plan exists it will eventually find it). 
 

@@ -17,7 +17,11 @@ class ExtractAgent(BaseAgent):
 
     def prompt(self, user_prompt: str):
         data = json.loads(user_prompt)
+        ...
+
 ```
 
 Depending on the LLM you use as a backend you may need to trap or coerce specific failures, but in general it is better to constrain the upstream agent (i.e. it is the upstream agent's problem to provide the JSON format that this downstream agent is expecting).
+
+The overridden `prompt()` should return a string, containing whatever information this agent makes available to any downstream agents in the workflow.
 

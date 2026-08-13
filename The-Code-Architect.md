@@ -12,7 +12,7 @@ If not, then open your favourite LLM assistant and use the `--use-failing-client
 
 In a command window, navigate to the `frugalai\thrifty` directory.
 
-Start thrifty using 'python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
+Start thrifty using `python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
 
 The interface shows a number of links, each accompanied by a sublink to a graph. Click on `Graph of Dag` and it opens a box-and-arrows picture. Each box is an agent that will complete a task and the arrow shows the communication routing. So in this case a `DAGAgent` will operate on your initial prompt, and the `ExtractAgent` will work on the output of the `DAGAgent`.
 

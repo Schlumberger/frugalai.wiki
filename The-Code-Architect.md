@@ -1,0 +1,33 @@
+# The Code Architect
+
+In this first tutorial we will use **thrifty** to build a python code architect that applies the well-known [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) approach and results in a tracer code as advocated in the [Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/).
+
+If you haven't already, begin by cloning the `frugalai` repository, and for convenience you can install the frugal module via `pip install frugalai`
+or build and install the python wheel yourself from the code.
+
+If you are using an LLM client, such as `azureopenai` ...
+If not, then open your favourite LLM assistant and use the `--use-failing-client` option.
+
+## The Thrifty Interface
+
+In a command window, navigate to the `frugalai\thrifty` directory.
+
+Start thrifty using 'python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
+
+The interface shows a number of links, each accompanied by a sublink to a graph. Click on `Graph of Dag` and it opens a box-and-arrows picture. Each box is an agent that will complete a task and the arrow shows the communication routing. So in this case a `DAGAgent` will operate on your initial prompt, and the `ExtractAgent` will work on the output of the `DAGAgent`.
+
+**What is a DAG?** A directed acyclic graph (DAG) has no loops. This means that information flows in the direction of the arrows and, importantly, has a well-defined start and end. By deciding that we will only run workflows that are DAGs we avoid the [Halting Problem](https://en.wikipedia.org/wiki/Halting_problem). The `DAGAgent`, then, generates a possible graph of agents and their interactions that will meet the requested prompt. In some systems you will provide a list of "skills" and the agent will generate the order in which to run them, if not carefully controlled this can result in a loop where the same tasks are being done over and over, which is potentially expensive! The `DAGAgent` is generating suggestions as to both what agents we should build and also the order in which we should then run them. If we had all the agents already, and knew which inputs they need and which outputs they generate, we could instead use [AI Planning](https://planning.wiki/guide) which has the advantage of being sound (if it finds a plan, that plan does meet the goal) and complete (if a valid plan exists it will eventually find it). 
+
+**Key Point** Each agent in this system will do a single specialized task. This might be called a "skill" in a system where the agent selects between skills and one or more get applied. We recommend always generating the DAG, whether for a fixed workflow like we are here, or by using [AI Planning](https://planning.wiki/guide). If you are using a system that does not support [AI Planning](https://planning.wiki/guide), a weaker alternative is to run in "Plan Mode" first so that you can estimate the compute cost.
+
+Hit the back-button on your browser and click on the Dag link.
+
+This opens the prompt page, with a textbox for your to enter your prompt, 
+```
+A workflow that uses Gang-of-Four software patterns to create an object-oriented python code
+```
+and click `Submit`
+
+If you are not using a backend LLM, when you click `Submit` you will see a page called **Human Input Required** indicating that no LLM-generated response was found. Usefully this lets you see the complete **System Prompt** and **User Prompt**. Simply copy and paste all the text below **Input:** into your favourite LLM and check the response. Copy just the JSON code and paste it into the text box in **thrifty** and click 'Submit'
+
+

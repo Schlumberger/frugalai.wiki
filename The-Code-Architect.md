@@ -14,6 +14,8 @@ In a command window, navigate to the `frugalai\thrifty` directory.
 
 Start thrifty using `python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
 
+Open `localhost:5000` in your favourite browser.
+
 The interface shows a number of links, each accompanied by a sublink to a graph. The bottom pair are empty, so if you click on `Automation¬ you will get a server error, and if you click on `Graph of Automation` you will get a message `Automation not found in ROUTES. No graph page created.` Once you have completed the first steps of this tutorial, your creation will appear here.
 
 
@@ -33,4 +35,24 @@ and click `Submit`
 
 If you are not using a backend LLM, when you click `Submit` you will see a page called **Human Input Required** indicating that no LLM-generated response was found. Usefully this lets you see the complete **System Prompt** and **User Prompt**. Simply copy and paste all the text below **Input:** into your favourite LLM and check the response. Copy just the JSON code from the LLM's response and paste it into the text box in **thrifty** and click 'Submit'
 
+The page now shows the full workflow completion, the **ExtractAgent** completed even though there was no LLM! If you examine the output you will see that the **ExtractAgent** output is also a JSON and a reduced form from the output of the **DagAgent**. If you inspect your directory structure you will find that a new directory has been inserted call `automation` and it will have the substructure:
+```
+automation
+ |- agents
+ |     |- MyThing_agent.json
+ |     |- MyThing_prompt.txt
+ |- config,json
+```
+The `agents` directory contains pairs of JSON and text files, the JSON files carry descriptions and default information about how an LLM can treat the task. The text files just have a title but will soon contain your System Prompts.
 
+Meanwhile the `config.json` carries the DAG structure. 
+
+So everything proposed by the **DAGAgent** was created on your local device by the **ExtractAgent**. Here a number of our principles are a play:
+- **Frugal** – we can readily and repeatably post-process JSON forat information in python, so there is no need to spend tokens asking an LLM to do the task.
+- **Secure** – an agent has access to your device but only in a limited specific way. There is no way for another agent to supply information that would cause this agent to perform other unwanted actions.
+- **Independent** – right-sizing the choice of LLM for every task
+- **Hybrid** - non-LLM-based agents interacting directly with LLM-based agents.
+
+See ...extractagent... for more details on how a "no-token" agent can be constructed. 
+
+Return to `localhost:5000` and click on the `Graph of Automation` to see the proposed agents and routing.

@@ -53,6 +53,6 @@ So everything proposed by the **DAGAgent** was created on your local device by t
 - **Independent** – right-sizing the choice of LLM for every task
 - **Hybrid** - non-LLM-based agents interacting directly with LLM-based agents.
 
-See ...extractagent... for more details on how a "no-token" agent can be constructed. 
+See [ExtractAgent](https://github.com/Schlumberger/frugalai/wiki/No-Token-Agents) for more details on how a "no-token" agent can be constructed. 
 
 Return to `localhost:5000` and click on the `Graph of Automation` to see the proposed agents and routing.

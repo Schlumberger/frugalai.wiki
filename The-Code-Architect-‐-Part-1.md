@@ -1,6 +1,6 @@
 # The Code Architect - Part 1 - Generation of a Plan
 
-In this first tutorial we will use **thrifty** to build a python code architect that applies the well-known [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) approach and results in a tracer code as advocated in the [Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/).
+In this first tutorial we will use **thrifty** to build a python code architect that applies the well-known [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) approach and results in a tracer code as advocated in the [Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/). 
 
 If you haven't already, begin by cloning the `frugalai` repository, and for convenience you can install the frugal module via `pip install frugalai`
 or build and install the python wheel yourself from the code.

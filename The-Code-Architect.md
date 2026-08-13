@@ -28,6 +28,6 @@ A workflow that uses Gang-of-Four software patterns to create an object-oriented
 ```
 and click `Submit`
 
-If you are not using a backend LLM, when you click `Submit` you will see a page called **Human Input Required** indicating that no LLM-generated response was found. Usefully this lets you see the complete **System Prompt** and **User Prompt**. Simply copy and paste all the text below **Input:** into your favourite LLM and check the response. Copy just the JSON code and paste it into the text box in **thrifty** and click 'Submit'
+If you are not using a backend LLM, when you click `Submit` you will see a page called **Human Input Required** indicating that no LLM-generated response was found. Usefully this lets you see the complete **System Prompt** and **User Prompt**. Simply copy and paste all the text below **Input:** into your favourite LLM and check the response. Copy just the JSON code from the LLM's response and paste it into the text box in **thrifty** and click 'Submit'
 
 

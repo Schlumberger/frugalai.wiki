@@ -38,3 +38,8 @@ The graph is in `automation\config.json` and is a dictionary where each key is a
 By editing this file we can change the compute graph for the workflow.
 
 In [Part 2](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-2) we will start populating the prompts corresponding to the individual task "agents". 
+
+### Aside
+You will often see "agents" rather than agents written in this tutorial. This is because we are creating agents in a very weak sense of the term [see M. Wooldridge and J. N. R., “Intelligent Agents: Theory and Practice,” The Knowledge Engineering Review, vol. 10, no. 2, pp. 115-152, 1995.](https://www.cambridge.org/core/journals/knowledge-engineering-review/article/abs/intelligent-agents-theory-and-practice/CF2A6AAEEA1DBD486EF019F6217F1597). 
+
+A weak definition has agents which possess autonomy, social ability, reactivity and pro-activeness. For the strong form, agents possess knowledge, beliefs, intentions and emotions. Our very weak definition has limited reactivity (it responds when it receive messages from upstream); social ability (receives messages from upstream, communicates downstream); autonomy and pro-activeness are less so. 

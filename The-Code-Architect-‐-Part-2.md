@@ -175,5 +175,5 @@ Copy the text, without the Example part, into `automation\Requirements_prompt.tx
 
 Save the file.
 
-The RequirementsAgent is now fully defined and we can run it to test in a [custom workflow].
+The RequirementsAgent is now fully defined and we can run it to test in a [custom workflow](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3).
 

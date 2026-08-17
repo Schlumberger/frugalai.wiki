@@ -37,4 +37,4 @@ The graph is in `automation\config.json` and is a dictionary where each key is a
 ```
 By editing this file we can change the compute graph for the workflow.
 
-
+In [Part 2](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-2) we will start populating the prompts corresponding to the individual task "agents". 

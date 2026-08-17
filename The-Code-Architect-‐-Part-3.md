@@ -60,13 +60,20 @@ Add a new path with the following (noting that your agent may be called somethin
     visitor: DefaultVisitor
 ```
 
-Save `thirfty\routes_test.yaml`
+Save `thirfty\routes_testing.yaml`
 Now restart Thrifty with
 ```
-python -m app --config routes_test.yaml
+python -m app --config routes_testing.yaml
 ```
 or 
 ```
-python -m app --config routes_test.yaml --use-failing-client
-``
+python -m app --config routes_testing.yaml --use-failing-client
+```
 if you are running the tutorial without an API key from an LLM provider.
+
+Now when you go to `localhost:5000` you will see the additional option to use the `test` workflow that you have just created.
+
+Run the test workflow with the prompt
+```
+A social networking app for professionals
+```

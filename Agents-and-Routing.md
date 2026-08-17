@@ -17,4 +17,24 @@ This variability might be something you find useful at the early idea stage. Whe
 
 Of course, once you have seen the proposed idea you may have ideas of your own.
 
+Returning to the topic of [Part 1](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-1), however, you will recall that we just want the architecture and the tracer code, so the current graph is for a far more extended code builder system that we really need. 
+
+The graph is in `automation\config.json` and is a dictionary where each key is an agent name and each value is a list of the upstream agents that directly pass their output along:
+```
+{
+  "RequirementsAgent": [], 
+  "DomainModelAgent": ["RequirementsAgent"], 
+  "PatternSelectionAgent": ["RequirementsAgent", "DomainModelAgent"], 
+  "ArchitectureAgent": ["DomainModelAgent", "PatternSelectionAgent"], 
+  "ClassDesignAgent": ["ArchitectureAgent"], 
+  "PatternIntegrationAgent": ["ClassDesignAgent", "PatternSelectionAgent"], 
+  "SequenceDesignAgent": ["PatternIntegrationAgent"], 
+  "PythonImplementationAgent": ["PatternIntegrationAgent", "SequenceDesignAgent"], 
+  "UnitTestAgent": ["PythonImplementationAgent"], 
+  "RefactoringAgent": ["PythonImplementationAgent", "UnitTestAgent"], 
+  "DocumentationAgent": ["RefactoringAgent", "PatternSelectionAgent"]
+}
+```
+By editing this file we can change the compute graph for the workflow.
+
 

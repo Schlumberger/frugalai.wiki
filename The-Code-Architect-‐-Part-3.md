@@ -82,4 +82,4 @@ A social networking app for professionals
 
 **Tip** You can use the output from this test to add the `Example (for calibration only, not to be reused verbatim)` section to your RequirementsAgent.
 
-In [Part 4]() we will complete our Code Architect and explore improving system prompts using a Critic and Updater approach.
+In [Part 4](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-4) we will complete our Code Architect and explore improving system prompts using a Critic and Updater approach.

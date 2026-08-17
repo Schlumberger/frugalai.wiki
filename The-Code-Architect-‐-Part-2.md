@@ -37,5 +37,24 @@ Our prompts will follow a standard format:
 ...
 ```
 
-Rather than writing the prompt ourselves, we will use the **Thrifty** Prompt Creator. Go to `localhost:5000` and select Prompt
+Rather than writing the prompt ourselves, we will use the **Thrifty** Prompt Creator. Go to `localhost:5000` and select Prompt_Creator.
+
+We start with the first prompt in our [DAG](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing) which was the `RequirementsAgent` (yours may have a different name).
+
+In the file `automation\agents\Requirements_agent.json` you will find a description that the LLM created for this agent,
+```
+{
+  "name": "RequirementsAgent",
+  "description": "Extracts and structures the functional and non-functional requirements from the user goal.",
+  "system_prompt_file" : "Requirements_prompt.txt",   
+  "temperature": 0.7,
+  "max_tokens": 32000
+}
+```
+
+We will combine this with our original request we made to the DAG agent in [Part 1](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-1). Giving us a prompt to use with the Prompt Creator:
+```
+As the first agent in a system that is A workflow that uses Gang-of-Four software patterns to create an object-oriented python code,
+this agent Extracts and structures the functional and non-functional requirements from the user goal.
+```
 

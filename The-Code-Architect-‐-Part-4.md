@@ -23,4 +23,15 @@ where you add the example output from the previous test to replace the `...`
 
 **Tip** Use a text editor when preparing these longer prompts, so you can both store them (so you can try them multiple times or create variations on them) and can cut-and-paste them into the **Thrifty** interface.
 
+Paste the proposed system prompt into the file `automation\agents\PatternSelection_prompt.txt` and add this as a downstream agent by updating the `routes_testing.yaml`:
 
+```  - path: /testing
+    methods: [GET, POST]
+    agent_dir: ./automation
+    workflow:
+       RequirementsAgent : []
+       PatternSelectionAgent : [RequirementsAgent]
+    visitor: DefaultVisitor
+```
+
+Then restart **Thrifty** to pick up the changes to the `routes_testing.yaml` and run the [test workflow again]().

@@ -8,6 +8,9 @@ A workflow that uses Gang-of-Four software patterns to create an object-oriented
 ```
 and the System Prompt of the **DAGAgent**.
 
+For example, when we ran the Part 1 tutorial we got:
+<img width="660" height="1269" alt="image" src="https://github.com/user-attachments/assets/4d5ae158-813f-45cf-85d5-c58e8a186a9c" />
+
 It is just a guess at what is needed. If you rename the `automation` directory to something else; then go back through the steps of [Part 1](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-1) and rerun the DAG creation you will likely get something different.
 
 This variability might be something you find useful at the early idea stage. When dealing with a coding agent that is reorganizing and suggesting new skills every time you run it, this variability translates to uncontrolled process and wasted tokens or compute.

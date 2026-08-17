@@ -55,4 +55,4 @@ So everything proposed by the **DAGAgent** was created on your local device by t
 
 See [ExtractAgent](https://github.com/Schlumberger/frugalai/wiki/No-Token-Agents) for more details on how a "no-token" agent can be constructed. 
 
-Return to `localhost:5000` and click on the `Graph of Automation` to see the proposed agents and routing.
+Return to `localhost:5000` and click on the `Graph of Automation` to see the proposed [agents and routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing).

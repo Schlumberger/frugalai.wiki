@@ -77,3 +77,6 @@ Run the test workflow with the prompt
 ```
 A social networking app for professionals
 ```
+
+**Tip** if you are running with `--use-failing-client` it can be good practice to open a second thread with the LLM for use when testing. This is because most online basic access systems (ChatGPT, Co-Pilot in Edge) store the chat thread and re-load it to prime the context. Here you have two contexts, one where you are building an agentic workflow and the other where you are running the agentic workflow to achieve some goal.
+

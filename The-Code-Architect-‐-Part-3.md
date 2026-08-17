@@ -49,3 +49,24 @@ Compare the view in `localhost:5000` and the directory structure of `thrifty` to
 - `workflow:` describes a custom workflow that can override the default `config.json` in `agent_dir` **this is where we construct our test workflow**
 - `visitor:` is a feature of **Trhifty** that we meet in REF.
 
+
+Add a new path with the following (noting that your agent may be called something different that `RequirementsAgent`):
+```
+  - path: /test
+    methods: [GET, POST]
+    agent_dir: ./automation
+    workflow:
+       RequirementsAgent : []
+    visitor: DefaultVisitor
+```
+
+Save `thirfty\routes_test.yaml`
+Now restart Thrifty with
+```
+python -m app --config routes_test.yaml
+```
+or 
+```
+python -m app --config routes_test.yaml --use-failing-client
+``
+if you are running the tutorial without an API key from an LLM provider.

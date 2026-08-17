@@ -1,0 +1,51 @@
+# The Code Architect - Part 3 - Custom Workflows
+
+We saw that the DAG creator in [Part 1](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-1) created a complete sketch of the workflow giving us lots of [agents and their routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing). Then in [Part 2](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-2) we elaborated one agent, which is going to write software requirements for us. We could run the whole automation workflow, but most of the agents do not yet have system prompts defined. Instead we will create a custom workflow.
+
+Copy `thrify\routes.yaml` to `thirfty\routes_testing.yaml` and open the file.
+
+It will have a set of routes that full describe the workflows used by **Thrifty**
+```
+routes:
+  - path: /dag
+    methods: [GET, POST]
+    agent_dir: ../examples/prompt_refiner
+    workflow:
+       DAGAgent : []
+       ExtractAgent : [DAGAgent]
+    visitor: DefaultVisitor
+
+  - path: /prompt_creator
+    methods: [GET, POST]
+    agent_dir: ../examples/prompt_refiner
+    workflow:
+      CreateAgent : []
+    visitor: DefaultVisitor
+
+  - path: /critic
+    methods: [GET, POST]
+    agent_dir: ../examples/prompt_refiner
+    workflow:
+       CriticAgent : []
+    visitor: DefaultVisitor
+
+  - path: /updater
+    methods: [GET, POST]
+    agent_dir: ../examples/prompt_refiner
+    workflow:
+       UpdaterAgent : []
+    visitor: DefaultVisitor
+
+  - path: /automation
+    methods: [GET, POST]
+    agent_dir: ./automation
+    visitor: DefaultVisitor
+```
+
+Compare the view in `localhost:5000` and the directory structure of `thrifty` to see how
+- `path:` points to an endpoint on `localhost:5000`
+- `methods:` are the standard HTML methods for `GET` and `POST` 
+- `agent_dir:` tells Thrifty where to find the agents for this endpoint
+- `workflow:` describes a custom workflow that can override the default `config.json` in `agent_dir` **this is where we construct our test workflow**
+- `visitor:` is a feature of **Trhifty** that we meet in REF.
+

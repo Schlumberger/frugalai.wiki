@@ -56,7 +56,7 @@ Add a new path with the following (noting that your agent may be called somethin
     methods: [GET, POST]
     agent_dir: ./automation
     workflow:
-       RequirementsAgent : []
+       RequirementExtractionAgent : []
     visitor: DefaultVisitor
 ```
 

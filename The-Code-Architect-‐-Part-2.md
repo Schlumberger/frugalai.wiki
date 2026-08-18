@@ -113,14 +113,16 @@ Clarifications:
 2. Simulation results may include properties such as temperature, pressure, flow rates, and structural integrity depending on user input.
 3. Visualization may involve graphical representations of the wellbore and simulation data for easier interpretation.
 4. The tool should support modifying input parameters and rerunning simulations to compare outcomes.
-.
+
 ```
 
-Here you can see that the form of our prompt is quite good and does contain many of the features we might want from a requirements creator. The example output, however, is wrong, so for now we will not use that.
+Here you can see that the form of our prompt is quite good and does contain many of the features we might want from a requirements creator. Often the example output is wrong. This is because token prediction cannot anticipate the result of using the System Prompt on an unseen user prompt. 
 
-Copy the text, without the Example part, into `automation\Requirements_prompt.txt`as a tip, it is worth prepending the sections of the prompt such as `Role` with the markdown heading 2 prefix `## ` as most LLMs are trained extensively on markdown text. 
+Copy the text from your result of running the Prompt Creator, without the Example part, into `automation\RequirementExtraction_prompt.txt` (or whatever yours is called.
+
+**Tip** it is worth pre-pending the sections of the prompt such as `Role` with the markdown heading 2 prefix `## ` as most LLMs are trained extensively on markdown text. 
 
 Save the file.
 
-The RequirementsAgent is now fully defined and we can run it to test in a [custom workflow](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3).
+The RequirementExtractionAgent is now fully defined and we can run it to test in a [custom workflow](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3).
 

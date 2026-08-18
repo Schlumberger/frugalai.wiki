@@ -41,7 +41,7 @@ Rather than writing the prompt ourselves, we will use the **Thrifty** Prompt Cre
 
 We start with the first prompt in our [DAG](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing) which was the `RequirementExtractionAgent` (yours may have a different name).
 
-In the file [`examples/software_architect_agents/agents/RequirementExtraction_agent.json`](https://github.com/Schlumberger/frugalai/examples/software_architect_agents/agents/RequirementExtraction_agent.json) you will find a description that the LLM created for this agent,
+In the file [`examples/software_architect_agents/agents/RequirementExtraction_agent.json`](https://github.com/Schlumberger/frugalai/blob/main/examples/software_architect_agents/agents/RequirementExtraction_agent.json) you will find a description that the LLM created for this agent,
 ```
 {
   "name": "RequirementExtractionAgent",

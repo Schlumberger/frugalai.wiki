@@ -22,17 +22,12 @@ Returning to the topic of [Part 1](https://github.com/Schlumberger/frugalai/wiki
 The graph is in `automation\config.json` and is a dictionary where each key is an agent name and each value is a list of the upstream agents that directly pass their output along:
 ```
 {
-  "RequirementsAgent": [], 
-  "DomainModelAgent": ["RequirementsAgent"], 
-  "PatternSelectionAgent": ["RequirementsAgent", "DomainModelAgent"], 
-  "ArchitectureAgent": ["DomainModelAgent", "PatternSelectionAgent"], 
-  "ClassDesignAgent": ["ArchitectureAgent"], 
-  "PatternIntegrationAgent": ["ClassDesignAgent", "PatternSelectionAgent"], 
-  "SequenceDesignAgent": ["PatternIntegrationAgent"], 
-  "PythonImplementationAgent": ["PatternIntegrationAgent", "SequenceDesignAgent"], 
-  "UnitTestAgent": ["PythonImplementationAgent"], 
-  "RefactoringAgent": ["PythonImplementationAgent", "UnitTestAgent"], 
-  "DocumentationAgent": ["RefactoringAgent", "PatternSelectionAgent"]
+  "RequirementDecompositionAgent": [], 
+  "PatternSelectionAgent": ["RequirementDecompositionAgent"], 
+  "ClassDesignAgent": ["RequirementDecompositionAgentt"], 
+  "PatternMappingAgent": ["PatternSelectionAgent",ClassDesignAgent"], 
+  "CodeGenerationAgent": ["PatternMappingAgent"], 
+  "CodeValidationAgent": ["CodeGenerationAgent"]
 }
 ```
 By editing this file we can change the compute graph for the workflow.

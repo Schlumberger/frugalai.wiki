@@ -8,6 +8,9 @@ or build and install the python wheel yourself from the code.
 If you are using an LLM client, such as `azureopenai` ...
 If not, then open your favourite LLM assistant and use the `--use-failing-client` option.
 
+An example of the system created through this tutorial is available in [`software_architect_agents`](https://github.com/Schlumberger/frugalai/tree/main/examples/software_architect_agents)
+The result from running this tutorial will differ because LLMs are stochastic and your own decisions will guide the outcome.
+
 ## The Thrifty Interface
 
 In a command window, navigate to the `frugalai\thrifty` directory.

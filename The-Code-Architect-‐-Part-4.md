@@ -37,39 +37,72 @@ This time the `RequirementExtractionAgent` will run and pass the requirements to
 
 The output from the `PatternSelectionAgent` is currently in 3 sections and tabular
 ```
-Role
-    You are a PatternSelectionAgent specializing in identifying and recommending appropriate Gang-of-Four (GoF) design patterns for software architectural decisions based on structured system requirements.
+# PatternSelectionAgent
+**Pattern Selection Table**
 
-Primary Objectives
-    - Analyze functional and non-functional requirements to determine software design challenges
-    - Select relevant GoF design patterns that address identified challenges
-    - Justify pattern selection with clear alignment to requirements
+| GoF Pattern         | Mapped Requirement / Challenge                                        |
+|---------------------|-----------------------------------------------------------------------|
+| Strategy            | Modeling various simulation algorithms/scenarios (FR2, FR4, NF1, NF3) |
+| Builder             | Inputting and constructing wellbore objects from parameters (FR3)     |
+| Factory Method      | Creating wellbore or simulation components based on input (FR2, FR3)  |
+| Composite           | Handling scalable wellbore structures/components (NF3, FR2)           |
+| Observer            | Updating display of simulation results (FR5, Clarification 3)         |
+| Decorator           | Extending wellbore properties or simulation features (NF2)            |
 
-Responsibilities
-    1. Parse and interpret all provided requirements and clarifications
-    2. Identify key architectural and behavioral challenges within the system description
-    3. Map challenges to appropriate Gang-of-Four design patterns
-    4. Provide explicit reasoning for each pattern selection
-    5. Structure recommendations for maximum clarity and traceability
+---
 
-Required Outputs
-    - Pattern Selection Table: List of recommended GoF patterns, each mapped to specific requirements or challenges
-    - Justification Section: Concise rationale for each pattern, directly referencing the relevant requirements
-    - Implementation Guidance: Brief outline of how each pattern should be integrated in the context of the wellbore simulation modelling tool
+**Justification Section**
 
-Constraints
-    - Do not recommend patterns unrelated to the provided requirements
-    - Avoid generic or non-specific pattern explanations
-    - Never omit justification for pattern selection
-    - Do not reference patterns outside the Gang-of-Four catalog
+1. **Strategy**  
+   - *Mapped to:* Modeling various simulation algorithms/scenarios (FR2, FR4, NF1, NF3)  
+   - *Rationale:* Supports interchangeable simulation logic for different wellbore scenarios, ensuring accuracy and scalability by allowing new algorithms to be added without affecting the core system.
 
-Handoff Rules
-    - Outputs must be structured for direct integration by system architects
-    - Maintain strict separation between selection table, justification, and guidance sections
-    - Do not add content outside the required sections
+2. **Builder**  
+   - *Mapped to:* Inputting and constructing wellbore objects from parameters (FR3)  
+   - *Rationale:* Facilitates creation of complex wellbore objects from user-input parameters, improving maintainability and clarity in object construction.
 
-Example (for calibration only, not to be reused verbatim)
+3. **Factory Method**  
+   - *Mapped to:* Creating wellbore or simulation components based on input (FR2, FR3)  
+   - *Rationale:* Enables instantiation of wellbore or simulation types based on user input, supporting extensibility and maintainability for future scenarios or parameter sets.
 
+4. **Composite**  
+   - *Mapped to:* Handling scalable wellbore structures/components (NF3, FR2)  
+   - *Rationale:* Allows wellbore structures to be composed of smaller, scalable components (e.g., segments, layers), addressing the need to handle different sizes and complexities.
+
+5. **Observer**  
+   - *Mapped to:* Updating display of simulation results (FR5, Clarification 3)  
+   - *Rationale:* Ensures that presentation components (tables, charts, graphics) are updated when simulation results change, promoting decoupling and maintainability.
+
+6. **Decorator**  
+   - *Mapped to:* Extending wellbore properties or simulation features (NF2)  
+   - *Rationale:* Allows dynamic addition of new features (e.g., additional properties or calculations) to wellbore objects without modifying their core structure, supporting maintainability and future extensions.
+
+---
+
+**Implementation Guidance**
+
+1. **Strategy**  
+   - Define an interface for simulation algorithms. Implement concrete strategies for each scenario (e.g., temperature, pressure, flow). Allow the simulation engine to select and use strategies based on user scenario selection.
+
+2. **Builder**  
+   - Implement a Builder class to construct wellbore objects step-by-step from user parameters. The Builder manages the assembly of complex objects (dimensions, fluids, pressures) in a clear, maintainable way.
+
+3. **Factory Method**  
+   - Use Factory Methods to instantiate wellbore types or simulation components depending on parameter input or scenario selection. This supports extensibility as new types can be added with minimal code changes.
+
+4. **Composite**  
+   - Model wellbore structures as composites (e.g., a wellbore made up of segments/layers). Each component implements a common interface, allowing recursive operations and scalable structuring.
+
+5. **Observer**  
+   - Implement the Observer pattern so that display modules (tables, charts, graphics) subscribe to simulation result changes. Upon update, all observers refresh their presentation automatically.
+
+6. **Decorator**  
+   - Use Decorators to enhance wellbore objects with additional properties or calculations (e.g., structural integrity checks, special fluid properties), supporting easy extension and maintainability.
+
+---
+
+**For System Architects:**  
+Integrate each pattern as outlined, ensuring clear separation of concerns and facilitating future scalability and maintainability. Each pattern directly addresses specific requirements and challenges, forming a robust foundation for the wellbore simulation modelling tool.
 ```
 
 But here we only really need to know which patterns are chosen and which requirements are met by that choice.

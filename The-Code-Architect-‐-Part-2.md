@@ -58,7 +58,7 @@ Extracts and structures the user's goal into explicit functional and design requ
 noting that this is the first agent in a workflow that uses Gang-of-Four software patterns to create an object-oriented python code
 ```
 
-We want the plan text version of the output, which can be accessed by right clicking on the output page and selecting "view source", copy just the part in the CreatePrompt section that is between the `<md-block>` tags.
+We want the plain text version of the output, which can be accessed by right clicking on the output page and selecting "view source", copy just the part in the CreatePrompt section that is between the `<md-block>` tags.
 
 In our case we got (yours will differ and will additionally depend on the LLM you are using):
 ```

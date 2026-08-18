@@ -73,9 +73,9 @@ if you are running the tutorial without an API key from an LLM provider.
 
 Now when you go to `localhost:5000` you will see the additional option to use the `test` workflow that you have just created.
 
-Run the test workflow with the prompt
+Run the test workflow with a prompt (you can, of course, try any prompt you wish here):
 ```
-A social networking app for professionals
+A wellbore simulation modelling tool
 ```
 
 **Tip** if you are running with `--use-failing-client` it can be good practice to open a second thread with the LLM for use when testing. This is because most online basic access systems (ChatGPT, Co-Pilot in Edge) store the chat thread and re-load it to prime the context. Here you have two contexts, one where you are building an agentic workflow and the other where you are running the agentic workflow to achieve some goal.

@@ -39,14 +39,14 @@ Our prompts will follow a standard format:
 
 Rather than writing the prompt ourselves, we will use the **Thrifty** Prompt Creator. Go to `localhost:5000` and select Prompt_Creator.
 
-We start with the first prompt in our [DAG](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing) which was the `RequirementsAgent` (yours may have a different name).
+We start with the first prompt in our [DAG](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing) which was the `RequirementExtractionAgent` (yours may have a different name).
 
-In the file `automation\agents\Requirements_agent.json` you will find a description that the LLM created for this agent,
+In the file [`examples\software_architect_agents\agents\RequirementExtraction_agent.json` you will find a description that the LLM created for this agent,
 ```
 {
-  "name": "RequirementsAgent",
-  "description": "Extracts and structures the functional and non-functional requirements from the user goal.",
-  "system_prompt_file" : "Requirements_prompt.txt",   
+  "name": "RequirementExtractionAgent",
+  "description": "Extracts and clarifies the core functional and non-functional requirements from the user prompt.",
+  "system_prompt_file" : "RequirementExtraction_prompt.txt",   
   "temperature": 0.7,
   "max_tokens": 32000
 }

@@ -54,7 +54,8 @@ In the file [`examples/software_architect_agents/agents/RequirementExtraction_ag
 
 We will combine this with our original request we made to the DAG agent in [Part 1](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-1). Giving us a prompt to use with the Prompt Creator:
 ```
-Extracts and structures the user's goal into explicit functional and design requirements for object-oriented Python code, noting that this is the first agent in a workflow that uses Gang-of-Four software patterns to create an object-oriented python code
+Extracts and structures the user's goal into explicit functional and design requirements for object-oriented Python code, 
+noting that this is the first agent in a workflow that uses Gang-of-Four software patterns to create an object-oriented python code
 ```
 
 We want the plan text version of the output, which can be accessed by right clicking on the output page and selecting "view source", copy just the part in the CreatePrompt section that is between the `<md-block>` tags.

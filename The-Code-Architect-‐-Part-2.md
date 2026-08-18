@@ -121,7 +121,7 @@ Here you can see that the form of our prompt is quite good and does contain many
 
 **Tip** Often the example output is wrong. This is because token prediction cannot anticipate the result of using the System Prompt on an unseen user prompt.  A better strategy is to just keep the proposed System Prompt above the example, then run it once and use that output as the Example section. 
 
-Copy the text from your result of running the Prompt Creator, without the Example part, into `automation\RequirementExtraction_prompt.txt` (or whatever yours is called.
+Copy the text from your result of running the Prompt Creator, without the Example part, into `automation\RequirementExtraction_prompt.txt` (yours may have a different name).
 
 **Tip** it is worth pre-pending the sections of the prompt such as `Role` with the markdown heading 2 prefix `## ` as most LLMs are trained extensively on markdown text. 
 

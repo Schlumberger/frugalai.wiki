@@ -80,6 +80,6 @@ A social networking app for professionals
 
 **Tip** if you are running with `--use-failing-client` it can be good practice to open a second thread with the LLM for use when testing. This is because most online basic access systems (ChatGPT, Co-Pilot in Edge) store the chat thread and re-load it to prime the context. Here you have two contexts, one where you are building an agentic workflow and the other where you are running the agentic workflow to achieve some goal.
 
-**Tip** You can use the output from this test to add the `Example (for calibration only, not to be reused verbatim)` section to your RequirementsAgent.
+**Tip** You can use the output from this test to add the `Example (for calibration only, not to be reused verbatim)` section to your requirements agent.
 
 In [Part 4](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-4) we will complete our Code Architect and explore improving system prompts using a Critic and Updater approach.

@@ -12,4 +12,24 @@ The system prompt: {} gave the response: {} but the expected output was: {}
 ``` 
 where you fill in the `{}` with the existing System Prompt, the response that your original prompt gave and the neatly structured `JSON` we wanted to receive as the output in [Part 4](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-4).
 
+The output will be something like:
+```
+# CriticAgent
+1. Observed Output Deviation  
+The agent produced a verbose, human-readable report with a table mapping patterns to requirement codes plus detailed justifications and implementation guidance, all in prose. The expert expected a concise, structured JSON object mapping each pattern to lists of functional and non-functional requirement indices, with no prose, justification, or implementation guidance.
 
+2. Likely Prompt-Level Cause  
+The system prompt strongly emphasized the need for structured, architect-ready documentation, including:  
+- Multiple sections: selection table, justification, and implementation guidance  
+- Requirements for explicit reasoning and clear mapping to requirements  
+However, it did not explicitly specify the desired output format (e.g., JSON), nor did it instruct the agent to produce a machine-parseable, minimal mapping rather than a human-oriented, prose-heavy report.
+
+3. Instruction Class  
+- Missing Instruction: The prompt never stated to produce a structured, machine-readable (e.g., JSON) mapping of patterns to requirement indices.
+- Underspecified Constraint: The prompt stated "structure recommendations for maximum clarity and traceability" but did not constrain the output format or verbosity, leaving "clarity" open to a verbose, prose-heavy interpretation.
+
+4. Minimal Instructional Delta Required  
+- Add a minimal instruction specifying the required output format (e.g., JSON or a mapping object) and that the mapping must use requirement indices, not prose or extended justifications.
+- Clarify that justification and implementation guidance are not required in this scenario, or that only a mapping is required if that is the expert’s expectation.  
+- Constrain "structure recommendations" to mean data structures or code-oriented mappings rather than prose sections.
+```

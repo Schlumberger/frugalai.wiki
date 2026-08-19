@@ -120,4 +120,4 @@ But here we only really need to know which patterns are chosen and which require
 }
 ```
 
-In Part 5 we will use the Critic and the Updater to improve the System Prompt for the `PatternSelectionAgent`.
+In [Part 5](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-5) we will use the Critic and the Updater to improve the System Prompt for the `PatternSelectionAgent`.

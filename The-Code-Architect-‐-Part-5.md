@@ -96,7 +96,9 @@ The updated System Prompt should look something like:
 }
 ```
 
-**Tip** the Updater may sometimes mark parts of the proposed changes as `[Added]` or `[Modified]`, you should delete those markers when updating your System Prompt. This gives them the flavour of suggestions, which is how they should be treated. If you run the Udpater a number of times you will get variations on the suggestions and you can, of course, simply type in an improved version once you spot the pattern. The use of full automation to do this kind of "learning" on system prompts is surprisingly inefficient. By using your oversight ("human-in-the-loop") you can readily achieve in 2 or 3 iterations what it can take a fully automated system several 10s or even 100s of iterations to achieve - and remember that iterations cost tokens!
+**Tip** the Updater may sometimes mark parts of the proposed changes as `[Added]` or `[Modified]`, you should delete those markers when updating your System Prompt. This gives them the flavour of suggestions, which is how they should be treated. 
+
+**Tip** If you run the Udpater a number of times you will get variations on the suggestions and you can, of course, simply type in an improved version once you spot the pattern. The use of full automation to do this kind of "learning" on system prompts is surprisingly inefficient. By using your oversight ("human-in-the-loop") you can readily achieve in 2 or 3 iterations what it can take a fully automated system several 10s or even 100s of iterations to achieve - and remember that iterations cost tokens!
 
 With this in place, re-run your test. For reference, the prompt we were using in the tests was:
 ```

@@ -19,7 +19,7 @@ Start thrifty using `python -m app` or `python -m app --use-failing-client` if y
 
 Open `localhost:5000` in your favourite browser.
 
-The interface shows a number of links, each accompanied by a sublink to a graph. The bottom pair are empty, so if you click on `Automation¬ you will get a server error, and if you click on `Graph of Automation` you will get a message `Automation not found in ROUTES. No graph page created.` Once you have completed the first steps of this tutorial, your creation will appear here.
+The interface shows a number of links, each accompanied by a sublink to a graph. The bottom pair are empty, so if you click on `Automation` you will get a server error, and if you click on `Graph of Automation` you will get a message `Automation not found in ROUTES. No graph page created.` Once you have completed the first steps of this tutorial, your creation will appear here.
 
 
 Click on `Graph of Dag` and it opens a box-and-arrows picture. Each box is an agent that will complete a task and the arrow shows the communication routing. So in this case a `DAGAgent` will operate on your initial prompt, and the `ExtractAgent` will work on the output of the `DAGAgent`.

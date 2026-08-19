@@ -98,5 +98,7 @@ The updated System Prompt should look something like:
 
 With this in place, re-run your test. For reference, the prompt we were using in the tests was:
 ```
-A wellbore simulator
+A wellbore simulation modelling tool
 ```
+
+In Part 6 we will complete our code generation system with a manually prepared system prompt.

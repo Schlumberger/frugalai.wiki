@@ -33,3 +33,12 @@ However, it did not explicitly specify the desired output format (e.g., JSON), n
 - Clarify that justification and implementation guidance are not required in this scenario, or that only a mapping is required if that is the expert’s expectation.  
 - Constrain "structure recommendations" to mean data structures or code-oriented mappings rather than prose sections.
 ```
+
+Here the response contains reasonable criticism, highlighting that a verbose response was provided rather than the concise `JSON` format.
+
+The Update will take a prompt of the form:
+```
+The system prompt: {} received the criticism: {} and needs a MEDIUM update
+```
+where again you replace `{}` with your own example. A medium update has been requested, the changes we are requesting are not subtle. In a mature system a low update could be used to fine-tune the automated response using the responses of many different subject matter experts (SMEs) to give the system a way of "learning" over time. Enabling the system to support SME input alongside AI-generated input is part of the **resilience** principle, it allows the SMEs to learn and retain key skills in completing the workflow which are required for those who may review AI-generated content and who may be asked to handle difficult cases where an existing workflow fails. The Updater is an example method for using that input to also improve or evolve the AI workflow over time, which can also be useful to maintain the workflow up-to-date with changes in business processes.
+

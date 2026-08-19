@@ -42,7 +42,7 @@ routes:
     visitor: DefaultVisitor
 ```
 
-Compare the view in `localhost:5000` and the directory structure of `thrifty` to see how
+Compare the view in `localhost:5000` and the directory structure of `thrifty` to see how:
 - `path:` points to an endpoint on `localhost:5000`
 - `methods:` are the standard HTML methods for `GET` and `POST` 
 - `agent_dir:` tells Thrifty where to find the agents for this endpoint

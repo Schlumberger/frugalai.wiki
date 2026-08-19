@@ -50,7 +50,7 @@ Compare the view in `localhost:5000` and the directory structure of `thrifty` to
 - `visitor:` is a feature of **Trhifty** that we meet in REF.
 
 
-Add a new path with the following (noting that your agent may be called something different that `RequirementsAgent`):
+Add a new path with the following (noting that your agent may be called something different that `RequirementExtractionAgent`):
 ```
   - path: /test
     methods: [GET, POST]

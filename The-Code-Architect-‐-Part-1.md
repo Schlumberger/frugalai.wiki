@@ -55,7 +55,7 @@ The `agents` directory contains pairs of JSON and text files, the JSON files car
 Meanwhile the `config.json` carries the DAG structure. 
 
 So everything proposed by the **DAGAgent** was created on your local device by the **ExtractAgent**. Here a number of our principles are a play:
-- **Frugal** – we can readily and repeatably post-process JSON forat information in python, so there is no need to spend tokens asking an LLM to do the task.
+- **Frugal** – we can readily and repeatably post-process JSON format information in python, so there is no need to spend tokens asking an LLM to do the task.
 - **Secure** – an agent has access to your device but only in a limited specific way. There is no way for another agent to supply information that would cause this agent to perform other unwanted actions.
 - **Independent** – right-sizing the choice of LLM for every task
 - **Hybrid** - non-LLM-based agents interacting directly with LLM-based agents.

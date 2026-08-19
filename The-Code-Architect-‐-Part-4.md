@@ -108,4 +108,16 @@ The output from the `PatternSelectionAgent` is currently in 3 sections and tabul
 Integrate each pattern as outlined, ensuring clear separation of concerns and facilitating future scalability and maintainability. Each pattern directly addresses specific requirements and challenges, forming a robust foundation for the wellbore simulation modelling tool.
 ```
 
-But here we only really need to know which patterns are chosen and which requirements are met by that choice.
+But here we only really need to know which patterns are chosen and which requirements are met by that choice. So the table at the top is only part we need, and we could summarize it in `JSON` likw:
+```
+{
+  "Strategy" : { "functional" : [2,4], "non-functional" : [1,3] },
+  "Builder"  : { "functional" : [3]},
+  "Factory"  : { "functional" : [2,3]},
+  "Composite" : { "functional" : [2], "non-functional" : [3] },
+  "Observer" :  { "functional" : [5] },
+  "Decorator" : { "non-functional" : [2] }
+}
+```
+
+In Part 5 we will use the Critic and the Updater to improve the System Prompt for the `PatternSelectionAgent`.

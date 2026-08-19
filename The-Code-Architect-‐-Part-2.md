@@ -117,7 +117,7 @@ Clarifications:
 
 ```
 
-Here you can see that the form of our prompt is quite good and does contain many of the features we might want from a requirements creator. 
+Here you can see that the form of our prompt is quite good and does contain many of the features we might want from a creator of software requirements.
 
 **Tip** Often the `## Example` output section from Prompt Creator will simply be wrong. This is because token prediction cannot anticipate the result of using the System Prompt on an unseen user prompt.  A better strategy is to just keep the proposed System Prompt above the example, then run it once and use that output as the `## Example` section. 
 

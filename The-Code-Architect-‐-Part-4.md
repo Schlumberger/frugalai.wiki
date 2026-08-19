@@ -31,7 +31,10 @@ Paste the proposed system prompt into the file `automation\agents\PatternSelecti
     visitor: DefaultVisitor
 ```
 
-Then restart **Thrifty** to pick up the changes to the `routes_testing.yaml` and run the [test workflow again](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3).
+Then restart **Thrifty** to pick up the changes to the `routes_testing.yaml` and run the [test workflow again](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3). For our example we were using:
+```
+A wellbore simulation modelling tool
+```
 
 This time the `RequirementExtractionAgent` will run and pass the requirements to the `PatternSelectionAgent`.
 

@@ -4,7 +4,7 @@ When we created the System Prompt for the `RequirementExtractionAgent` it was th
 
 Often the intermediate outputs are not intended for the subject matter expert; so we can be more concise and use structured formats such as `JSON` to encourage compact outputs that have roughly the same token-count each time (meeting our **frugal** requirement).
 
-In our [routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing), the next step is either a `PatternSelectionAgent`or a 'ClassDesignAgent'. It actually makes no sense to separate branches in this way  as our goal of using [standard architectural patterns](https://en.wikipedia.org/wiki/Design_Patterns) means that our class structure will follow from the choice of design patterns.
+In our [routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing), the next step is either a `PatternSelectionAgent`or a `ClassDesignAgent`. It actually makes no sense to separate branches in this way  as our goal of using [standard architectural patterns](https://en.wikipedia.org/wiki/Design_Patterns) means that our class structure will follow from the choice of design patterns.
 
 In the `automation\agents` directory see whether your initial DAG created a `PatternSelectionAgent`, if not you can create one by copying and renaming one of the existing `*_agent.json` `*_prompt.txt` pairs.
 

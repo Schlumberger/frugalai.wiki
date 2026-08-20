@@ -36,7 +36,7 @@ The architect is then left with:
 
 This is the **handover problem** where the architect requires a deep causal understanding to diagnose the issue, but that understanding needs to have been built over many examples - the architect receives control when the situation is most difficult to handle.
 
-Emerging architectural innovation is not in the LLM's training set, so you are increasingly optimized around yesterday's solutions. This is illustrated starkly by our choice of tutorial case - the Gang-of-Four patterns do not include microservices, for example.
+Emerging architectural innovations are not in the LLM's training set, so you are increasingly optimized around yesterday's solutions. This is illustrated starkly by our choice of tutorial case - the Gang-of-Four patterns do not include microservices, for example.
 
 The basic apprenticeship space of software architects involves working with:
 - design reviews

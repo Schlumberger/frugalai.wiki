@@ -66,5 +66,5 @@ After changing the routing you will need to restart **Thrifty**, you can refer b
 
 Now test the workflow on our target prompt (or your own prompt if you prefer):
 ```
-A wellbore simulation model
+A wellbore simulation modelling tool
 ```

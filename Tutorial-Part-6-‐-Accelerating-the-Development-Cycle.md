@@ -62,7 +62,7 @@ The routing in `routes_testing.yaml` need to be updated so that this class recei
        ClassDesignAgent : [RequirementDecompositionAgent, PatternSelectionAgent]
     visitor: DefaultVisitor
 ```
-After changing the routing you will need to restart **Thrifty**, you can refer back to Part 3 if needed.
+After changing the routing you will need to restart **Thrifty**, you can refer back to [Part 3](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-3-%E2%80%90-Custom-Workflows) if needed.
 
 Now test the workflow on our target prompt (or your own prompt if you prefer):
 ```

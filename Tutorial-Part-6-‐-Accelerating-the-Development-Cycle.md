@@ -49,6 +49,8 @@ We know that we want to go from standard software patterns to runnable python th
     - No additional explanations or rationale outside the required format
 ```
 
+If you prefer to have the LLM suggest the initial System Prompt, follow the steps in Part 2
+
 The routing in `routes_testing.yaml` need to be updated so that this class receives input from both the `RequirementDecompositionAgent` and the `PatternSelectionAgent':
 ```
 - path: /testing
@@ -59,4 +61,10 @@ The routing in `routes_testing.yaml` need to be updated so that this class recei
        PatternSelectionAgent : [RequirementDecompositionAgent]
        ClassDesignAgent : [RequirementDecompositionAgent, PatternSelectionAgent]
     visitor: DefaultVisitor
+```
+After changing the routing you will need to restart **Thrifty**, you can refer back to Part 3 if needed.
+
+Now test the workflow on our target prompt (or your own prompt if you prefer):
+```
+A wellbore simulation model
 ```

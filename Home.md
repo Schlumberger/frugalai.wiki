@@ -7,5 +7,5 @@ Due to the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Auto
 To teach automation such that the LLM is removed entirely.
 ```
 
-The [tutorial]() explores some of the ways in which proposed workflows can be defined and then refined. Suggested tasks that can be automated in a straightforward way (e.g. [automate the boring stuff with python](https://automatetheboringstuff.com/) become LLM-free, and remaining LLM-based tasks become atomic and targeted so that their cost (tokens in and tokens out) becomes more predictable.
+The [tutorial](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-1-%E2%80%90-Generation-of-a-Plan) explores some of the ways in which proposed workflows can be defined and then refined. Suggested tasks that can be automated in a straightforward way (e.g. [automate the boring stuff with python](https://automatetheboringstuff.com/) become LLM-free, and remaining LLM-based tasks become atomic and targeted so that their cost (tokens in and tokens out) becomes more predictable.
 

@@ -45,7 +45,7 @@ The basic apprenticeship space of software architects involves working with:
 - root-cause analysis
 - architectural failures
 
-**Tip** A good starting point is to create a list, like the one above, of the skills that are needed.
+**Tip** A good starting point is to create a list, like the one above, of the skills that are needed and how they are learned today.
 
 **Tip** Have Red-Team reviews. These are reviews where the goal is to pick fault with the AI-generated content, not to review but to actively find the imperfections and overlooked alternatives.
 

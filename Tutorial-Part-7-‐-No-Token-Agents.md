@@ -1,0 +1,31 @@
+# The Code Architect - Part 7 - No Token Agents
+
+Not every task needs to be handle by an LLM. We require that non-LLM, or "no token", agents are supported so that there is no unnecessary tokenization which costs us money without adding any benefit to the result.
+
+Here we have such a case, in [Part 6]() we ended up with a system that completed the task we wanted and produced runnable python code. Whilst we could copy-and-paste that code to test it, we might instead want to write out the file, or even write out the file and submit a return to github.
+
+Those tasks do not require an LLM, so we will avoid the overhead of using an LLM.
+
+We do this by creating a file `agents.py` in an `automation/plugins` directory. You may have seen this before when we []().
+
+Save the following in the `agents.py` file:
+```
+from frugal.agents import BaseAgent
+
+class CodeGenerationAgent(BaseAgent):
+    def __init__(self, azure_openai_client, config):
+        super().__init__(azure_openai_client, config)
+
+    def prompt(self, user_prompt: str):
+        # correct common LLM errors
+        user_prompt = user_prompt.replace("```python","")
+        user_prompt = user_prompt.replace("```","")
+
+        with open('./output_code.py','w',encoding='utf-8') as f:
+            f.write(user_prompt)
+        return user_prompt # a simple pass through
+
+```
+
+Building off the `frugal.agents` base class means that this can then be treated like any other agent in the tree. 
+

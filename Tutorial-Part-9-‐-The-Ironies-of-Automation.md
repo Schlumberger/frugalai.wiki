@@ -2,7 +2,7 @@
 
 In [Part 8]() our code was finished and packaged for our subject matter experts (SMEs) to start using.
 
-Unfortunately this exposed us to the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation).
+Unfortunately this exposes us to the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation).
 
 For example, a software architect working with an SME will typically:
 1. Interview the SME and possibly other stakeholders

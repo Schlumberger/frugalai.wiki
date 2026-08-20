@@ -42,4 +42,18 @@ We need to inform the computation graph that this agent is in code rather than b
 ```
 Here the `"type"` is pointing to the file where the agent's code is defined.
 
-Separately, the `routes_testing.yaml` must be updated to route the output from the `` into the `CodeGenerationAgent`
+Separately, the `routes_testing.yaml` must be updated to route the output from the `ClassDesignAgent` into the `CodeGenerationAgent`:
+```
+  - path: /testing
+    methods: [GET, POST]
+    agent_dir: ./automation
+    workflow:
+       RequirementsAgent : []
+       PatternSelectionAgent : [RequirementsAgent]
+       ClassDesignAgent : [RequirementsAgent, PatternSelectionAgent]
+       CodeGenerationAgent : [ClassDesignAgent]
+    visitor: DefaultVisitor
+```
+You will need to restart **Thrifty** to pick up the changes in the routing.
+
+We now have an end-to-end code generation system that takes a user's prompt and turns it into running code that follows the architectural principles of  

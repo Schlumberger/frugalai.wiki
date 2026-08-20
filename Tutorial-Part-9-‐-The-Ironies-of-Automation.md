@@ -51,7 +51,7 @@ The basic apprenticeship space of software architects involves working with:
 
 **Tip** Rotate manual fulfillment. For any skill that needs to be trained and retained, have that task manually fulfilled some percentage of the time.
 
-In **frugal** there is an illustrative [resilient registry](https://github.com/Schlumberger/frugalai/blob/main/frugal/resilient_registry.py) that can be accessed in **Thrifty** a command-line option
+In **frugal** there is an illustrative [resilient registry](https://github.com/Schlumberger/frugalai/blob/main/frugal/resilient_registry.py) that can be accessed in **Thrifty** via a command-line option
 ```
 python -m app --use-resilient-registry --user my_name
 ```

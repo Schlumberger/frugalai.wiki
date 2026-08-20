@@ -49,7 +49,7 @@ We know that we want to go from standard software patterns to runnable python th
     - No additional explanations or rationale outside the required format
 ```
 
-If you prefer to have the LLM suggest the initial System Prompt, follow the steps in Part 2
+If you prefer to have the LLM suggest the initial System Prompt, follow the steps in [Part 2](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-2-%E2%80%90-System-Prompts)
 
 The routing in `routes_testing.yaml` need to be updated so that this class receives input from both the `RequirementDecompositionAgent` and the `PatternSelectionAgent':
 ```
@@ -68,3 +68,6 @@ Now test the workflow on our target prompt (or your own prompt if you prefer):
 ```
 A wellbore simulation modelling tool
 ```
+The result should be a python code. You can paste this into a file and test it to see if it runs and whether the software pattern implementations make sense for your case.
+
+If you decide that any of the "agents" need refinement, you can use the Critic and Update from [Part 4]() to get insights into how to improve their responses.

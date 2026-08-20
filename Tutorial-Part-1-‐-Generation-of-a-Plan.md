@@ -64,4 +64,4 @@ See [ExtractAgent](https://github.com/Schlumberger/frugalai/wiki/No-Token-Agents
 
 Return to `localhost:5000` and click on the `Graph of Automation` to see the proposed [agents and routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing).
 
-In [Part 2](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-2) we will add some functionality to those tasks.
+In [Part 2](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-2-%E2%80%90-System-Prompts) we will add some functionality to those tasks.

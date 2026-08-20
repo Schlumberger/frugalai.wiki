@@ -1,4 +1,4 @@
-# The Code Architect - Part 5 - the Critic and the Updater
+# The Code Architect - Part 5 - The Critic and the Updater
 
 When you come across self-refining or self-improving agent systems, they will typically be using a method loosely based on [Actor-Critic Algorithms](https://en.wikipedia.org/wiki/Actor-critic_algorithm)
 

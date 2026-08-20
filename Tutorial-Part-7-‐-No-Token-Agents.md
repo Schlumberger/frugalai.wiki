@@ -6,7 +6,7 @@ Here we have such a case, in [Part 6]() we ended up with a system that completed
 
 Those tasks do not require an LLM, so we will avoid the overhead of using an LLM.
 
-We do this by creating a file `agents.py` in an `automation/plugins` directory. You may have seen this before when we []().
+We do this by creating a file `agents.py` in an `automation/plugins` directory. You may have seen this before when we discussed the [ExtractAgent](https://github.com/Schlumberger/frugalai/wiki/No-Token-Agents).
 
 Save the following in the `agents.py` file:
 ```

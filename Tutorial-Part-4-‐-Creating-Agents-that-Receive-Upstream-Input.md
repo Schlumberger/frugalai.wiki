@@ -10,7 +10,7 @@ In the `automation\agents` directory see whether your initial DAG created a `Pat
 
 From `localhost:5000` open the Prompt Creator.
 
-This time the prompt should contain both the instructions and the example input (which you can copy from the previous [test of the RequirementExtractionAgent](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3)).
+This time the prompt should contain both the instructions and the example input (which you can copy from the previous [test of the RequirementExtractionAgent](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-3-%E2%80%90-Custom-Workflows)).
 
 ```
 The PatternSelectionAgent identifies appropriate Gang-of-Four design patterns based on the structured requirements based on input like:

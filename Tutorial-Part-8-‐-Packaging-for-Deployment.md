@@ -23,6 +23,8 @@ Instead of having the `workflow` defined in the YAML, you could update the `conf
 
 To avoid clutter, you can delete all the unused `*_agent.json` and `*_prompt.txt` files. These were merely suggestions generated pseudo-randomly by the LLM in [Part 1]() and if they are unused at this point then they are not needed.
 
+In [`examples/software_architect_agents`](https://github.com/Schlumberger/frugalai/tree/main/examples/software_architect_agents) we have left the clutter from the test run of the tutorial, so you can get an idea of a "normal" level of clutter that an agentic system might create. This will also give you an appreciation for the role of the SME in guiding what, at first glance, can give the impression of a fully automated approach.
+
 **Tip** De-cluttering the workflow is good practice. When working with enterprise grade agentic systems, there will be a level of unused clutter that builds up as "skills" or "agents". This is normal because the LLM is stochastically generating stuff and you as the SME need to decide what is irrelevant or duplicating.
 
 You can then zip the directory structure:

@@ -29,3 +29,17 @@ class CodeGenerationAgent(BaseAgent):
 
 Building off the `frugal.agents` base class means that this can then be treated like any other agent in the tree. 
 
+We need to inform the computation graph that this agent is in code rather than being a system prompt, so in `automation/agents/CodeGeneration_agent.json` put:
+```
+{
+  "name": "CodeGenerationAgent",
+  "type" : "plugins/agents.py",
+  "description": "Produces idiomatic, complete object-oriented Python code implementing the specified patterns and wiring.",
+  "system_prompt_file" : "CodeGeneration_prompt.txt",   
+  "temperature": 0.7,
+  "max_tokens": 32000
+}
+```
+Here the `"type"` is pointing to the file where the agent's code is defined.
+
+Separately, the `routes_testing.yaml` must be updated to route the output from the `` into the `CodeGenerationAgent`

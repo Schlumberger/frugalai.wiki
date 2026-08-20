@@ -105,4 +105,4 @@ With this in place, re-run your test. For reference, the prompt we were using in
 A wellbore simulation modelling tool
 ```
 
-In Part 6 we will complete our code generation system with a manually prepared system prompt.
+In [Part 6](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-6-%E2%80%90-Accelerating-the-Development-Cycle) we will complete our code generation system with a manually prepared system prompt.

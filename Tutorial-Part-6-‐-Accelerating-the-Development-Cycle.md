@@ -71,3 +71,5 @@ A wellbore simulation modelling tool
 The result should be a python code. You can paste this into a file and test it to see if it runs and whether the software pattern implementations make sense for your case.
 
 If you decide that any of the "agents" need refinement, you can use the Critic and Update from [Part 5](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-5-%E2%80%90-The-Critic-and-the-Updater) to get insights into how to improve their responses.
+
+In [Part 7]() we will explore how to code a "no-token" agent, so that our final system is a hybrid between LLM and non-LLM parts.

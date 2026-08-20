@@ -42,3 +42,26 @@ The basic apprenticeship space of software architects involves working with:
 - root-cause analysis
 - architectural failures
 
+**Tip** A good starting point is to create a list, like the one above, of the skills that are needed.
+
+**Tip** Have Red-Team reviews. These are reviews where the goal is to pick fault with the AI-generated content, not to review but to actively find the imperfections and overlooked alternatives.
+
+**Tip** Rotate manual fulfillment. For any skill that needs to be trained and retained, have that task manually fulfilled some percentage of the time.
+
+In **frugal** there is an illustrative [resilient registry](https://github.com/Schlumberger/frugalai/blob/main/frugal/resilient_registry.py) that can be accessed in **Thrifty** a command-line option
+```
+python -m app --use-resilient-registry --user my_name
+```
+
+You will see that a user name is required with the resilient registry, that is because tracking of an individual's expertise as a training log can be key to monitoring and providing training opportunities to retain skills at the high level of expertise required.
+
+Whilst far from being a solved problem, the [resilient registry](https://github.com/Schlumberger/frugalai/blob/main/frugal/resilient_registry.py) can provide examples of:
+1. Skill-atrophy detection
+2. Competency-based intervention
+3. Task-specific proficiency tracking
+4. Preventing "rubber-stamp" authorization by tracking how often AI recommendations are rejected in review
+
+It currently does not, for example, guarantee that training in reasoning is applied (the user could copy-and-paste the request into their favourite LLM, by-passing the training element); it does not deliberately train outside of the workflow.
+
+**Tip** Before rolling out an automated workflow, think about how [Bainbridge's ironies of automation](https://www.sciencedirect.com/science/article/abs/pii/0005109883900468) apply in your case and sketch a plan to handle it.
+

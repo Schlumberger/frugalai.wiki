@@ -26,7 +26,9 @@ Why was this decision made?
 What was this pattern selected?
 Which assumptions failed?
 ```
-can be lost when most of the time the AI generates an architecture that works. The architect is then left with:
+can be lost when most of the time the AI generates an architecture that works. 
+
+The architect is then left with:
 - cascading failures
 - race conditions
 - emergent coupling

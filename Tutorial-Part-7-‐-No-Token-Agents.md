@@ -2,7 +2,7 @@
 
 Not every task needs to be handle by an LLM. We require that non-LLM, or "no token", agents are supported so that there is no unnecessary tokenization which costs us money without adding any benefit to the result.
 
-Here we have such a case, in [Part 6]() we ended up with a system that completed the task we wanted and produced runnable python code. Whilst we could copy-and-paste that code to test it, we might instead want to write out the file, or even write out the file and submit a return to github.
+Here we have such a case, in [Part 6](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-6-%E2%80%90-Accelerating-the-Development-Cycle) we ended up with a system that completed the task we wanted and produced runnable python code. Whilst we could copy-and-paste that code to test it, we might instead want to write out the file, or even write out the file and submit a return to github.
 
 Those tasks do not require an LLM, so we will avoid the overhead of using an LLM.
 

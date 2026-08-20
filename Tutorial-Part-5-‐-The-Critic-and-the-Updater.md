@@ -10,7 +10,7 @@ The format for the Critic's prompt is:
 ```
 The system prompt: {} gave the response: {} but the expected output was: {}
 ``` 
-where you fill in the `{}` with the existing System Prompt, the response that your original prompt gave and the neatly structured `JSON` we wanted to receive as the output in [Part 4](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-4).
+where you fill in the `{}` with the existing System Prompt, the response that your original prompt gave and the neatly structured `JSON` we wanted to receive as the output in [Part 4](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-4-%E2%80%90-Creating-Agents-that-Receive-Upstream-Input).
 
 The output will be something like:
 ```

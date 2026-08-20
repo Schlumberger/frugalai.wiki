@@ -10,4 +10,7 @@ When you are asking to be **frugal**, the objective would be something like `for
 
 **Tip** If you know what you want, just type it in.
 
-If you are following the [tutorial example]() you will recall that we want
+If you are following the [tutorial example]() you will recall that we want to build a python code architect that applies the well-known [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) approach and generates tracer code as advocated in the [Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/). 
+
+The first part is now working, and we end up with some reasonable requirements and a `JSON` that concisely defines the mapping between design patterns and the numbered requirements.
+

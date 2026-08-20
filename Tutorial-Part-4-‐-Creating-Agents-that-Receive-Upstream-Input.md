@@ -31,7 +31,7 @@ Paste the proposed system prompt into the file `automation\agents\PatternSelecti
     visitor: DefaultVisitor
 ```
 
-Then restart **Thrifty** to pick up the changes to the `routes_testing.yaml` and run the [test workflow again](https://github.com/Schlumberger/frugalai/wiki/The-Code-Architect-%E2%80%90-Part-3). For our example we were using:
+Then restart **Thrifty** to pick up the changes to the `routes_testing.yaml` and run the [test workflow again](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-3-%E2%80%90-Custom-Workflows). For our example we were using:
 ```
 A wellbore simulation modelling tool
 ```

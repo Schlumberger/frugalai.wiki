@@ -64,7 +64,7 @@ Whilst far from being a solved problem, the [resilient registry](https://github.
 3. Task-specific proficiency tracking
 4. Preventing "rubber-stamp" authorization by tracking how often AI recommendations are rejected in review
 
-It currently does not, for example, guarantee that training in reasoning is applied (the user could copy-and-paste the request into their favourite LLM, by-passing the training element); it does not deliberately train outside of the workflow.
+It currently does not, for example, guarantee that training in reasoning is applied (the user could copy-and-paste the request into their favourite LLM, by-passing the training element); it does not deliberately train outside of the workflow. So unfortunately this is no silver bullet solution.
 
 **Tip** Before rolling out an automated workflow, think about how [Bainbridge's ironies of automation](https://www.sciencedirect.com/science/article/abs/pii/0005109883900468) apply in your case and sketch a plan to handle it.
 

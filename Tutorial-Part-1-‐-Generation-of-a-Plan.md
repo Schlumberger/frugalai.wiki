@@ -5,7 +5,7 @@ In this first tutorial we will use **thrifty** to build a python code architect 
 If you haven't already, begin by cloning the `frugalai` repository, and for convenience you can install the frugal module via `pip install frugalai`
 or build and install the python wheel yourself from the code.
 
-If you are using an LLM client, such as `azureopenai` ...
+If you are using an LLM client, such as `azureopenai` see the information on [attaching to LLM clients](https://github.com/Schlumberger/frugalai/wiki/Clients)
 If not, then open your favourite LLM assistant and use the `--use-failing-client` option.
 
 An example of the system created through this tutorial is available in [`software_architect_agents`](https://github.com/Schlumberger/frugalai/tree/main/examples/software_architect_agents)

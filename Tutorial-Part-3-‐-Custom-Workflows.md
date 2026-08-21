@@ -47,7 +47,7 @@ Compare the view in `localhost:5000` and the directory structure of `thrifty` to
 - `methods:` are the standard HTML methods for `GET` and `POST` 
 - `agent_dir:` tells Thrifty where to find the agents for this endpoint
 - `workflow:` describes a custom workflow that can override the default `config.json` in `agent_dir` **this is where we construct our test workflow**
-- `visitor:` is a feature of **Trhifty** that we meet in REF.
+- `visitor:` is a feature of **Thrifty** that we do not use in this tutorial but you can learn about in the {Physics Profiler example]().
 
 
 Add a new path with the following (noting that your agent may be called something different that `RequirementExtractionAgent`):

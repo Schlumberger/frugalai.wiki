@@ -2,7 +2,7 @@
 
 We saw that the DAG creator in [Part 1](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-1-%E2%80%90-Generation-of-a-Plan) created a complete sketch of the workflow giving us lots of [agents and their routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing). Then in [Part 2](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-2-%E2%80%90-System-Prompts) we elaborated one agent, which is going to write software requirements for us. We could run the whole automation workflow, but most of the agents do not yet have system prompts defined. Instead we will create a custom workflow.
 
-Copy `thrify\routes.yaml` to `thirfty\routes_testing.yaml` and open the file.
+Copy `thrify\routes.yaml` to `thrifty\routes_testing.yaml` and open the file.
 
 It will have a set of routes that full describe the workflows used by **Thrifty**
 ```

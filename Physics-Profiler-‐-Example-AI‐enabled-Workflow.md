@@ -1,7 +1,7 @@
 # Physics Profiler 
 
 The **Thrifty** tutorial steps were followed to create a system that can generate a Physics model description from a user prompt.
-This example is available in []().
+This example is available in [](). The Physics Profiler demonstrates the use of the [visitor]() and the [LANGUAGE.md]()
 
 ## Testing the Physics Profiler
 

@@ -127,5 +127,4 @@ Copy the text from your result of running the Prompt Creator, without the Exampl
 
 Save the file.
 
-The RequirementExtractionAgent is now fully defined and we can run it to test in a [custom workflow](hhttps://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-3-%E2%80%90-Custom-Workflows).
-
+The RequirementExtractionAgent is now fully defined and in [Part 3](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-3-%E2%80%90-Custom-Workflows) we can run it in a custom workflow.

@@ -43,4 +43,4 @@ If you now start **Thrifty** with your revised `routes.yaml` you will see that i
 
 This would be great if all software architecture problems could be solved automatically, but we know that is not the case. Any AI-enabled workflow needs **resilience**, to train and retain the skills of the SME. In our example this is so that they are making informed reviews of generated code, and have sufficient working knowledge of Software Design Patterns to be able to step in and make design choices in cases where the LLM fails.
 
-This is part of the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation) and in [Part 9]() we explore some basic approaches to the problem.
+This is part of the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation) and in [Part 9](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-9-%E2%80%90-The-Ironies-of-Automation) we explore some basic approaches to the problem.

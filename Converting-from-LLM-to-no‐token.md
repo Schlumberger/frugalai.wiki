@@ -27,7 +27,7 @@ Preserve hierarchy exactly — do not flatten or reorder.
 ```
 These tasks are clearly text substitutions, and as the System Prompt refined a lot of extra sections with rules on converting math symbols and and lists, table formatting etc. were added.
 
-**Tip** if the System Prompt tries to force the LLM into text substitution, it will be faster, cheaper and more reliable to do the same task in code with a [no-token agent]().
+**Tip** if the System Prompt tries to force the LLM into text substitution, it will be faster, cheaper and more reliable to do the same task in code with a [no-token agent](https://github.com/Schlumberger/frugalai/wiki/No-Token-Agents). 
 
 The switch was made by creating the `/examples/style_agents/plugins/agents.py` and, keeping the markdown to LaTeX substitutions and functions so that they can be improved over time, a small class implementing the `frugal.agents` `BaseAgent` was created:
 ```

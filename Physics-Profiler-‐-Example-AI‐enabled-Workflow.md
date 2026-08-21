@@ -1,7 +1,7 @@
 # Physics Profiler 
 
 The **Thrifty** tutorial steps were followed to create a system that can generate a Physics model description from a user prompt.
-This example is available in [](). The Physics Profiler demonstrates the use of the [visitor](https://github.com/Schlumberger/frugalai/wiki/Using-Visitors) and the [LANGUAGE.md](https://github.com/Schlumberger/frugalai/wiki/LANGUAGE.md). It also provides an example of [converting from LLM to no-token]() and how to decide when to switch.
+This example is available in [`examples/physics_agents'](https://github.com/Schlumberger/frugalai/tree/main/examples/physics_agents). The Physics Profiler demonstrates the use of the [visitor](https://github.com/Schlumberger/frugalai/wiki/Using-Visitors) and the [LANGUAGE.md](https://github.com/Schlumberger/frugalai/wiki/LANGUAGE.md). It also provides an example of [converting from LLM to no-token]() and how to decide when to switch.
 
 ## Testing the Physics Profiler
 

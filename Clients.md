@@ -21,7 +21,7 @@ class Client(ABC):
         # return the response
         pass
 ```
-The class is a Facade pattern that hides the client's implementation features from **frugal** so that we are only dealing with the `chat()` method. You can see here that there are explicit keywords for model choise, temperature, max_tokens etc. and these can appear in the specification of agents via their `*_agent.json` files. They are, however, suggestions only because the **frugal** system can be accessed using any implementation of the 
+The class is a Facade pattern that hides the client's implementation features from **frugal** so that we are only dealing with the `chat()` method. You can see here that there are explicit keywords for model choice, temperature, max_tokens etc. and these can appear in the specification of agents via their `*_agent.json` files. They are, however, suggestions only because the **frugal** system can be accessed using any implementation of the 
 
 ## An AzureOpenAI Client
 

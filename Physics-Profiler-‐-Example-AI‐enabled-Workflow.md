@@ -36,4 +36,4 @@ This time, if you are using the failing client you will need to copy-and-paste b
 
 When the workflow has completed, in addition to showing all the individual agent responses in the **Thrifty** window, there will be a `content.md` and a `context.txt` file in the working directory. The `context.tex` file contains LaTeX code, which can be pasted in as sections to a LaTeX report.
 
-The content was reworded to align with formal reporting language and formatted to LaTeX by using the [vistor system](https://github.com/Schlumberger/frugalai/wiki/Using-Visitors) which runs its own AI-enabled workflow to apply a (`LANGUAGE.md`)[]
+The content was reworded to align with formal reporting language and formatted to LaTeX by using the [vistor system](https://github.com/Schlumberger/frugalai/wiki/Using-Visitors) which runs its own AI-enabled workflow to apply a (`LANGUAGE.md`)[https://github.com/Schlumberger/frugalai/wiki/LANGUAGE.md]

@@ -1,5 +1,7 @@
 # The LanguageAgent
 
+**Tip** if you want your workflows to share a consistent house style, consider constructing your own style agents.
+
 Within the `examples\style_agents\agents` we find an example of a `LanguageAgent`. This makes use of an additional auxiliary file `aux_file` and a templated `user_prompt_file`:
 ```
 {

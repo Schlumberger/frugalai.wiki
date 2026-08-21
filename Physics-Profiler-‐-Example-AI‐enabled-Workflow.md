@@ -26,7 +26,7 @@ Click `Submit`
 
 The response will be an example break-down of the question into a more detailed structure that is a suitable base to establish a physics model.
 
-**Tip** It is important to review this initial step because the full workflow contains 18 nodes, and each node represents a call to an LLM. Additionally, this workflow invokes additional [`examples/style_agents'](https://github.com/Schlumberger/frugalai/tree/main/examples/style_agents) to capture outputs for LaTeX reports. By making sure that the `IntentAgent` is giving reasonable responses you are reducing the risk that the overall Physics workflow fails to provide a useful output.
+**Tip** It is important to review this initial step because the full workflow contains 18 nodes, and each node represents a call to an LLM. Additionally, this workflow invokes additional [`examples/style_agents`](https://github.com/Schlumberger/frugalai/tree/main/examples/style_agents) to capture outputs for LaTeX reports. By making sure that the `IntentAgent` is giving reasonable responses you are reducing the risk that the overall Physics workflow fails to provide a useful output.
 
 Go back to `localhost:5000` and click on `Physics`
 

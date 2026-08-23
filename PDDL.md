@@ -2,7 +2,7 @@
 
 PDDL is a standard language used in AI planning to describe a problem that an automated planner can solve. The [Planning.Wiki](https://planning.wiki/) is a great starting point and contains many useful reasources.
 
-There is a [plug-in for VSCode](https://marketplace.visualstudio.com/items?itemName=jan-dolejsi.pddl) that can support the devlopment of planning solutions. For local use, the python moduel [pyperplan](https://pypi.org/project/pyperplan/); for online testing there is [editor.planning](https://editor.planning.domains/#); and [PPDL4J](http://pddl4j.imag.fr) offers a Java-based option.
+There is a [plug-in for VSCode](https://marketplace.visualstudio.com/items?itemName=jan-dolejsi.pddl) that can support the devlopment of planning solutions. For local use, the python module [pyperplan](https://pypi.org/project/pyperplan/); for online testing there is [editor.planning](https://editor.planning.domains/#); and [PPDL4J](http://pddl4j.imag.fr) offers a Java-based option.
 
 In the [`examples\coding`](https://github.com/Schlumberger/frugalai/tree/main/examples/coding) example, a PDDL workflow has been created. 
 The graph for the process is:

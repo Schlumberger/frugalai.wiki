@@ -26,5 +26,11 @@ The Semantic Web agents each have distinct functionality:
 - **gUFOSerializationAgent** - Converts a fully defined semantic model into deployable gUFO ontology format.
 - **SPARQLAgent** - Produces a system prompt for a prompt-to-SPARQL agent.
 
-Here there are some design choices. 
+Here there are some design choices. For example, the writing of Aristotelian sentences is one approach to try to provide a clean bridge between human authored text to an ontology; alternative such as defining competency questions, or using box-and-arrows diagrams or hierarchical entity-relationship modelling are all valid choices.
+
+The alignment with an upper ontology is deferred until the **gUFOSerializationAgent**. 
+
+Finally the **SPARQLAgent** is designing a System Prompt under the assumption that an LLM-to-SPARQL chatbot access to the knowledge structures is going to form part of the deploymnent.
+
+
 

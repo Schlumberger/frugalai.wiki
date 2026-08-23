@@ -33,5 +33,5 @@ The steps are:
 - **GSS2CSPAgent** - From a Generator Semantic Specification (GSS) in YAML to a fully specified constraint program (CSP). A formal mapping to constraint program form.
 - **MiniZINCAgent** - converting the constraint program to MiniZINC code.
 
-A [visitor]() is used to write out `MiniZINCAgent.mzn` which can be directly read into the MiniZINC IDE for testing and further development.
+A [visitor](https://github.com/Schlumberger/frugalai/wiki/Using-Visitors) is used to write out `MiniZINCAgent.mzn` which can be directly read into the MiniZINC IDE for testing and further development.
 

@@ -1,6 +1,6 @@
 # The Code Architect - Part 9 - The Ironies of Automation
 
-In [Part 8]() our code was finished and packaged for our subject matter experts (SMEs) to start using.
+In [Part 8](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-8-%E2%80%90-Packaging-for-Deployment) our code was finished and packaged for our subject matter experts (SMEs) to start using.
 
 Unfortunately this exposes us to the [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation).
 

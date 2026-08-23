@@ -58,4 +58,4 @@ You will need to restart **Thrifty** to pick up the changes in the routing.
 
 We now have an end-to-end code generation system that takes a user's prompt and turns it into running code that follows the architectural principles of [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) and presents an example trace through that code.
 
-In [Part 8]() we package it for use by others.
+In [Part 8](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-8-%E2%80%90-Packaging-for-Deployment) we package it for use by others.

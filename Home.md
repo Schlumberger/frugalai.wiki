@@ -11,4 +11,4 @@ The [tutorial](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-1-%E2
 
 The [`examples`](https://github.com/Schlumberger/frugalai/tree/main/examples) include an on-going [`coding`](https://github.com/Schlumberger/frugalai/tree/main/examples/coding) project where we are exploring how languages of formal AI can be supported by LLM-enabled workflows. We encourage exploration and contribution to this effort.
 
-We are also interested to better understand how [resilience]() can be designed-in.
+We are also interested to better understand how [resilience](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-9-%E2%80%90-The-Ironies-of-Automation) can be designed-in.

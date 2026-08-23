@@ -34,5 +34,5 @@ Finally the **SPARQLAgent** is designing a System Prompt under the assumption th
 
 **Tip** When authoring additional coding agents, always consider the process of the Subject Matter Expert (SME) that performs the role today. If the agentic graph does not reflect the SME's process, it should be questioned in depth and often adjusted to suit. In areas where SMEs take different approaches the automation of LLM-enabled workflows can be used to elaborate from an initial prompt across these different approaches. 
 
-**Tip** In most workflows there are many microdecisions relying on the SME retaining and further developing their own skills (e.g. in generating Aristotelian sentences), so consider how [resilience]() will be implemented for your workflow.
+**Tip** In most workflows there are many microdecisions relying on the SME retaining and further developing their own skills (e.g. in generating Aristotelian sentences), so consider how [resilience](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-9-%E2%80%90-The-Ironies-of-Automation) will be implemented for your workflow.
 

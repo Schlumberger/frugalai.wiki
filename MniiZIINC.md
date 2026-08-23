@@ -34,3 +34,4 @@ The steps are:
 - **MiniZINCAgent** - converting the constraint program to MiniZINC code.
 
 A [visitor]() is used to write out `MiniZINCAgent.mzn` which can be directly read into the MiniZINC IDE for testing and further development.
+

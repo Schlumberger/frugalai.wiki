@@ -1,6 +1,6 @@
 # Semantic Web
 
-There are a lot of good introductions to [Semantic Web](https://www.w3.org/2001/sw/wiki/Main_Page). For this example one approach has been taken, but in this topic, as is also true in the other coding examples to a greater or lesser extent, there is no universally agreed process for developing a Semantic Web representation of a subject.
+There are a lot of good introductions to [Semantic Web](https://www.w3.org/2001/sw/wiki/Main_Page). For this example one approach has been taken, however, as is also true in the other coding examples to a greater or lesser extent, there is no universally agreed process for developing a Semantic Web representation of a subject.
 
 We recommend at least authoring an overview of several paragraphs when seeding the Semantic Web workflow.
 

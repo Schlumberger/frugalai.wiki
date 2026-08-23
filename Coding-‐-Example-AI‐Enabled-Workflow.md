@@ -66,5 +66,5 @@ The problem requires sequential planning by generating a sequence of actions to 
 
 The problem has been classified and routed to the appropriate formal-specification agent.
 ```
-Go back to `localhost:5000` and this time choose "PDDL" and enter the suggested prompt.
+Go back to `localhost:5000` and this time choose ["PDDL"](https://github.com/Schlumberger/frugalai/wiki/PDDL) and enter the suggested prompt.
  

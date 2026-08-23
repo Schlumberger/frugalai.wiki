@@ -2,7 +2,7 @@
 
 [MiniZINC](https://www.minizinc.org/) is a high-level constraint modelling language that allows you to easily express and solve discrete optimization problems. It has an IDE that can be installed locally, which gives access to multiple different constraint solvers, with the option to install more.
 
-The workflow for creating an initial MiniZINC program follows 3 steps in the **Thrifty** `examples/coding` system. 
+The workflow for creating an initial MiniZINC program follows 3 steps in the **Thrifty** [`examples/coding`](https://github.com/Schlumberger/frugalai/tree/main/examples/coding) system. 
 
 Start **Thrifty** using:
 ```
@@ -33,4 +33,4 @@ The steps are:
 - **GSS2CSPAgent** - From a Generator Semantic Specification (GSS) in YAML to a fully specified constraint program (CSP). A formal mapping to constraint program form.
 - **MiniZINCAgent** - converting the constraint program to MiniZINC code.
 
-
+A [visitor]() is used to write out `MiniZINCAgent.mzn` which can be directly read into the MiniZINC IDE for testing and further development.

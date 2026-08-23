@@ -9,4 +9,4 @@ To teach automation such that the LLM is removed entirely.
 
 The [tutorial](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-1-%E2%80%90-Generation-of-a-Plan) explores some of the ways in which proposed workflows can be defined and then refined. Suggested tasks that can be automated in a straightforward way (e.g. [automate the boring stuff with python](https://automatetheboringstuff.com/) become LLM-free, and remaining LLM-based tasks become atomic and targeted so that their cost (tokens in and tokens out) becomes more predictable.
 
-The `examples` include an on-going `coding` project where we are exploring how languages of formal AI can be supported by LLM-enabled workflows. We encourage exploration and contribution to this effort.
+The [`examples`](https://github.com/Schlumberger/frugalai/tree/main/examples) include an on-going `coding` project where we are exploring how languages of formal AI can be supported by LLM-enabled workflows. We encourage exploration and contribution to this effort.

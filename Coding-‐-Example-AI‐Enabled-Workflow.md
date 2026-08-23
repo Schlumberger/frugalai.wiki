@@ -8,7 +8,7 @@ The `examples/coding` provides:
 - [Coding for constraints (MiniZinc)](https://github.com/Schlumberger/frugalai/wiki/MniiZIINC)
 - [Coding for Planning (PDDL)](https://github.com/Schlumberger/frugalai/wiki/PDDL)
 - [Coding for Multi-Objective Optimization (pyMOO)](https://github.com/Schlumberger/frugalai/wiki/pyMOO)
-- Coding for Knowledge Graphs (Semantic Web)
+- [Coding for Knowledge Graphs (Semantic Web)](https://github.com/Schlumberger/frugalai/wiki/Semantic-Web)
 - Coding for Formal Verification (VEHICLE)
 
 Start by running 

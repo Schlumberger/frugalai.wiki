@@ -9,7 +9,7 @@ The `examples/coding` provides:
 - [Coding for Planning (PDDL)](https://github.com/Schlumberger/frugalai/wiki/PDDL)
 - [Coding for Multi-Objective Optimization (pyMOO)](https://github.com/Schlumberger/frugalai/wiki/pyMOO)
 - [Coding for Knowledge Graphs (Semantic Web)](https://github.com/Schlumberger/frugalai/wiki/Semantic-Web)
-- Coding for Formal Verification (VEHICLE)
+- [Coding for Formal Verification (VEHICLE)](https://github.com/Schlumberger/frugalai/wiki/Vehicle)
 
 Start by running 
 ```

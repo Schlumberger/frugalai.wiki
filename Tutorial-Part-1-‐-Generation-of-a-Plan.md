@@ -14,6 +14,7 @@ The result from running this tutorial will differ because LLMs are stochastic an
 ## The Thrifty Interface
 
 In a command window, navigate to the `frugalai\thrifty` directory.
+If this is the first use, make sure the supporting modules are installed by running `python -m pip install -r requirements.txt`
 
 Start thrifty using `python -m app` or `python -m app --use-failing-client` if you are not using a backend LLM.
 

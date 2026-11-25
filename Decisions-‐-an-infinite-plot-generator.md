@@ -2,6 +2,8 @@
 
 The [Plot](https://github.com/Schlumberger/frugalai/tree/main/examples/plot) example is used throughout this section. Here we mean plot as in story, and the example implements an infinite story-line generator where every twist in the story is selected by choosing between options based on Georges Polti's [36 Dramatic Situations](https://en.wikipedia.org/wiki/The_Thirty-Six_Dramatic_Situations). The user also decides whether to add another twist to the story or try to resolve an ending. The initial prompt can be vague, for example `an archeologist makes a discovery`. You are encouraged to try the example alongside reading the article to get a complete picture of the concepts being employed.
 
+**Note:** Human interruption is treated as an exception to automation. So when using this feature you need to use the `--use-resumable-registry` commandline option for Thrifty. 
+
 ## Decisions
 Decisions, as defined here, are made by humans. They are subjective and involve consideration of trade-offs. 
 

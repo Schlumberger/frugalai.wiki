@@ -77,3 +77,51 @@ decisions:
         path : /end_story
 ``` 
 Again the implementation is delegated to the app level, so in Thrifty a minimal implementation simply renders buttons with the names of the options.
+
+The changes to the original `routes:` are minimal, in order to support `decisions:` the DAGs need to be able to persist output which is handled by locally routing into variables that a `path:` `produces:` and these variables can then be consumed at the top of a DAG. For example:
+```
+routes:
+  - path: /begin_story
+    methods: [GET, POST]
+    agent_dir: ../examples/plot
+    workflow:
+      PremiseInterpretationAgent : [] 
+    visitor: DefaultVisitor
+    produces : 
+      story_state : PremiseInterpretationAgent
+
+  - path: /middle_story
+    methods: [GET, POST]
+    agent_dir: ../examples/plot
+    workflow:
+      IngestAgent : [story_state]
+      PoltiSituationAgent : [ IngestAgent ]
+      DramaticSituationSelectionAgent : [PoltiSituationAgent]
+      SituationTransitionAgent : [IngestAgent, DramaticSituationSelectionAgent]
+      ResolutionAssessmentAgent : [IngestAgent, SituationTransitionAgent]
+    visitor: DefaultVisitor
+    produces : 
+      story_state : SituationTransitionAgent
+
+  - path: /end_story
+    methods: [GET, POST]
+    agent_dir: ../examples/plot
+    workflow:
+      EndingAgent : [story_state]
+    visitor: DefaultVisitor
+```
+Here the variable `story_state` can be produced by the path `/begin_story` and by the path `/middle_story`. It is consumed by either the `IngestAgent` in the `/middle_story' or by the `EndingAgent` in the `/end_story`.
+
+**Note:** in the Thrifty reference implementation we do not support the use of the 'produces' output from a DAG other than as an entry-point to a subsequent DAG. The minimal no-token agent is illustrated by `IngestAgent` from the [example/plot/plugins/agents.py](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py):
+```
+class IngestAgent(BaseAgent):
+    def prompt(self, user_prompt : str):
+        return user_prompt
+```
+In your own implementations you may want to restrict this further by taking a copy of `user_prompt` rather than passing it through, so that DAGs cannot alter externally provided input.
+
+## Summary of the philosophy
+
+A DAG represents a partially ordered plan or plan-fragment, it is designed to execute automaatically end-to-end. Sometimes an individual task requires a human decision and it may not make sense to host it externally, for example having the human provide the response because the LLM-failed or because it is important that the person responsible for the workflow knows how a specific task works (the "stick-and-rudder" skills retention). In each case this is an exception to full automation, so a task raises an exception.
+
+When chaining together the partial plans, there can be a human intervention to select one branch or another. These are captured in the YAML as `decisions:` In the reference [Thrifty app](https://github.com/Schlumberger/frugalai/blob/main/thrifty/app.py) the user sees simple buttons that allow them to choose which branch to take next. 

@@ -16,7 +16,7 @@ Here we will look at two interesting situations that a fully automated workflow 
 ### An agent can generate examples but human decision maker is needed to select a preference
 
 Custom Agents can throw an exception, the `HumanInputRequired` exception, and this will be passed up to the top level.
-In the [https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py) example we have:
+In the [examples/plot/plugins/agents.py](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py) example we have:
 ```
 class DramaticSituationSelectionAgent(BaseAgent):
 

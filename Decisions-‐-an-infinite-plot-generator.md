@@ -112,7 +112,7 @@ routes:
 ```
 Here the variable `story_state` can be produced by the path `/begin_story` and by the path `/middle_story`. It is consumed by either the `IngestAgent` in the `/middle_story` or by the `EndingAgent` in the `/end_story`.
 
-**Note:** in the Thrifty reference implementation we do not support the use of the 'produces' output from a DAG other than as an entry-point to a subsequent DAG. The minimal no-token agent is illustrated by `IngestAgent` from the [example/plot/plugins/agents.py](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py):
+**Note:** in the Thrifty reference implementation we do not support the use of the `produces` output from a DAG other than as an entry-point to a subsequent DAG. The minimal no-token agent is illustrated by `IngestAgent` from the [example/plot/plugins/agents.py](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plugins/agents.py):
 ```
 class IngestAgent(BaseAgent):
     def prompt(self, user_prompt : str):

@@ -60,7 +60,7 @@ This is sufficient to demonstrate how a user decision point can be accommodated 
 
 To enable these, Frugal treats the DAGs as partial plans. An extra section in the YAML then maps each DAG's `path` across steps where a `step` has `options` that represent the user's choices.
 
-For example in [https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plot_routes.yaml](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plot_routes.yaml)
+For example in [examples/plot/plot_routes.yaml](https://github.com/Schlumberger/frugalai/blob/main/examples/plot/plot_routes.yaml)
 ```
 decisions:
   - step: /begin_story

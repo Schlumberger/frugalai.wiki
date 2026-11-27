@@ -38,7 +38,7 @@ class DramaticSituationSelectionAgent(BaseAgent):
 ```
 The input `user_prompt`comes from an upstream agent and is passed through with minimal processing into a `HumanInputRequired` exception, that is handled in the Thrifty [`app.py`](https://github.com/Schlumberger/frugalai/blob/main/thrifty/app.py) via the same `registry.interrupt` mechanism used by the [resilient registry](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-9-%E2%80%90-The-Ironies-of-Automation). 
 
-In [`app.py`](https://github.com/Schlumberger/frugalai/blob/main/thrifty/app.py) an example implementation detects that the 1registry.interrupt` reason is `"ui"` and offers simple implementations for rendering the paragraph and radio-button table:
+In [`app.py`](https://github.com/Schlumberger/frugalai/blob/main/thrifty/app.py) an example implementation detects that the `registry.interrupt` reason is `"ui"` and offers simple implementations for rendering the paragraph and radio-button table:
 ```
 def render_ui_interrupt(interrupt):
     ui = interrupt["ui_spec"]

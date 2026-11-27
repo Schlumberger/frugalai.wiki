@@ -122,6 +122,6 @@ In your own implementations you may want to restrict this further by taking a co
 
 ## Summary of the philosophy
 
-A DAG represents a partially ordered plan or plan-fragment, it is designed to execute automaatically end-to-end. Sometimes an individual task requires a human decision and it may not make sense to host it externally, for example having the human provide the response because the LLM-failed or because it is important that the person responsible for the workflow knows how a specific task works (the "stick-and-rudder" skills retention). In each case this is an exception to full automation, so a task raises an exception.
+A DAG represents a partially ordered plan or plan-fragment, it is designed to execute automatically end-to-end. Sometimes an individual task requires a human decision and it may not make sense to host it externally, for example having the human provide the response because the LLM-failed or because it is important that the person responsible for the workflow knows how a specific task works (the "stick-and-rudder" skills retention). In each case this is an exception to full automation, so a task raises an exception.
 
 When chaining together the partial plans, there can be a human intervention to select one branch or another. These are captured in the YAML as `decisions:` In the reference [Thrifty app](https://github.com/Schlumberger/frugalai/blob/main/thrifty/app.py) the user sees simple buttons that allow them to choose which branch to take next. 

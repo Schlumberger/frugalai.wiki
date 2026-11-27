@@ -9,7 +9,7 @@ Decisions, as defined here, are made by humans. They are subjective and involve 
 
 In [Agents and Routing](https://github.com/Schlumberger/frugalai/wiki/Agents-and-Routing) there is an example of a Directed Acyclic Graph (DAG) of purely software "agents" interacting by message passing; and in [the tutorial](https://github.com/Schlumberger/frugalai/wiki/Tutorial-Part-1-%E2%80%90-Generation-of-a-Plan) we discuss why we always want a DAG for our LLM workflows to avoid the [Halting Problem](https://en.wikipedia.org/wiki/Halting_problem). This means that any itertive loops must be unrolled ahead of letting the workflow loose to consume tokens, because accidentally coming across an inifinite loop can be very expensive. 
 
-There are two interesting situations that a purely software agentic workflow cannot handle:
+Here we will look at two interesting situations that a fully automated workflow cannot handle:
 1. An agent can generate examples but a human decision maker is needed to select a preference.
 2. An iterative scheme may have sufficiently resolved the problem, or it may not, a human decision maker is needed to judge sufficiency and loop again or move the result on to a new chain.
 

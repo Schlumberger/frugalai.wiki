@@ -78,7 +78,7 @@ decisions:
 ``` 
 Again the implementation is delegated to the app level, so in Thrifty a minimal implementation simply renders buttons with the names of the options.
 
-The changes to the original `routes:` are minimal, in order to support `decisions:` the DAGs need to be able to persist output which is handled by locally routing into variables that a `path:` `produces:` and these variables can then be consumed at the top of a DAG. For example:
+The changes to the original `routes:` are minimal, in order to support `decisions:`, however, the DAGs need to be able to persist output across that decision. That is handled by locally routing into variables that a `path:` `produces:` and these variables can then be consumed at the top of a DAG. For example:
 ```
 routes:
   - path: /begin_story
